@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10172b"><meta name="description" content="KYRIE ELEISON INFINITY — platformă modulară de cunoaștere și tehnologie.">
+  <link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./assets/icon.svg">
+  <title>KYRIE ELEISON INFINITY</title><link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="KYRIE ELEISON INFINITY home"><span class="brand-mark">∞</span><span><b>KYRIE ELEISON</b><small>INFINITY PLATFORM</small></span></a>
+      <div class="side-label" data-i18n="workspace">SPAȚIU DE LUCRU</div>
+      <nav id="moduleNav" aria-label="Module"></nav>
+      <div class="side-bottom"><span class="status-dot"></span><span data-i18n="localMode">Mod local · date pe dispozitiv</span></div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn mobile-menu" id="menuBtn" aria-label="Deschide meniul">☰</button>
+        <div><div class="eyebrow" data-i18n="platform">PLATFORMĂ DIGITALĂ</div><h1 id="pageTitle">Panou central</h1></div>
+        <div class="top-actions"><label class="language-label" for="languageSelect">◎</label><select id="languageSelect" aria-label="Language"></select><button class="avatar" id="profileBtn" title="Profil">F</button></div>
+      </header>
+      <section id="view" class="view" tabindex="-1"></section>
+      <footer><span>KYRIE ELEISON INFINITY</span><span id="footerStatus">V1.0 · Web</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <dialog id="modal"><form method="dialog" class="modal-card"><button class="modal-close" aria-label="Închide">×</button><div id="modalContent"></div></form></dialog>
+  <script src="./app.js"></script>
+</body></html>
